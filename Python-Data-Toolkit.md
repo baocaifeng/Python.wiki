@@ -7,7 +7,7 @@ conda pack -n <env_name> -o output.tar.gz
 ~~~
 
 复制压缩文件到不联网的新机器上
-将压缩文件解压到 **/anaconda/envs/** 或者 **/miniconda/envs/**下面
+将压缩文件解压到 **/anaconda/envs/** 或者 **/miniconda/envs/** 下面
 ~~~
 tar -xzvf output.tar.gz -C /anaconda/envs/<new_env_name>
 conda env list
