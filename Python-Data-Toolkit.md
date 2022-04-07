@@ -42,3 +42,8 @@ conda install -c anaconda pyodbc
 - 【XML 处理工具】：xmltodict，lxml（其中lxml容易造成多个依赖冲突， 非必要不建议搭配安装进工具集，需要实验解决冲突）
 - 【JSON 处理工具】：内置
 - 【INI 处理工具】：内置
+
+~~~
+conda install -c anaconda xmltodict
+conda install -c conda-forge pdfplumber
+~~~
