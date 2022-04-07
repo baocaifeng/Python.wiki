@@ -35,3 +35,10 @@ conda install -c anaconda pymysql
 conda install -c conda-forge cx_oracle
 conda install -c anaconda pyodbc
 ~~~
+
+## 2. 常用的常见的数据文件格式解析器安装
+- 【PDF 处理工具】：pdfplumber （其中已经包括了pdfminer, pdfminer.six）
+- 【Excel 处理工具】：xlrd （已经封装进pandas，不需要单独安装）
+- 【XML 处理工具】：xmltodict，lxml（其中lxml容易造成多个依赖冲突， 非必要不建议搭配安装进工具集，需要实验解决冲突）
+- 【JSON 处理工具】：内置
+- 【INI 处理工具】：内置
