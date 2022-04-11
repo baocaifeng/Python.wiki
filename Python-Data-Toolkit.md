@@ -74,4 +74,5 @@ conda install -c conda-forge scrapy
 conda install -c conda-forge scipy
 conda install -c conda-forge pandas
 conda install -c conda-forge numpy
+conda install -c conda-forge matplotlib
 ~~~
