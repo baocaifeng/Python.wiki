@@ -19,7 +19,9 @@ conda env list
 - ODBC是为Windows应用程序访问数据库提供的一组接口。优点是灵活性，通过改变驱动和连接方式可以使用不同的数据库。缺点是性能差。
 使用ODBC连接方式实现ETL的话，在ETL程序至少有两层，分别是ODBC Manager层和ODBC Driver层。
 
-# 打造一个常用的（基础版）python data toolkit
+# 基础版 python data toolkit
+- 通常数据获取方式：数据库，文件，网页
+
 ## 1. 常用的常见的数据库的python驱动安装
 - 【开源轻量数据库】Sqlite3：内置
 - 【开源关系型数据库】MySQL： pymysql
@@ -46,4 +48,30 @@ conda install -c anaconda pyodbc
 ~~~
 conda install -c anaconda xmltodict
 conda install -c conda-forge pdfplumber
+~~~
+
+## 3. 常用的常见的网页爬虫框架
+- 【urllib3】：内置
+- 【requests】：Http请求，内置
+- 【BeautifulSoup4】：简单
+- 【Scrapy】：进阶
+
+~~~
+conda install -c anaconda beautifulsoup4
+conda install -c conda-forge scrapy
+~~~
+
+- 数据类型：数值型，文本型，图片
+（视频音频流媒体数据，属于进阶的，特殊需求特殊对待）
+
+## 1. 数据处理
+- 【pandas】：基础
+- 【numpy】：基础
+- 【scipy】：基础
+- 【matplotlib】：基础
+
+~~~
+conda install -c conda-forge scipy
+conda install -c conda-forge pandas
+conda install -c conda-forge numpy
 ~~~
