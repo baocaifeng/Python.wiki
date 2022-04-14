@@ -76,3 +76,19 @@ conda install -c conda-forge pandas
 conda install -c conda-forge numpy
 conda install -c conda-forge matplotlib
 ~~~
+
+## 2. 数据可视化
+- 【Dash】：基础
+
+~~~
+conda install -c plotly jupyter-dash
+~~~
+
+
+## 3. 文档生成器
+- 【docx】：支持office word布局，常用于生成数据库交付文档
+- 【sphinx】：利用注释自动生成文档，常用于代码文档生成
+~~~
+conda install -c conda-forge python-docx
+conda install -c conda-forge sphinx
+~~~
