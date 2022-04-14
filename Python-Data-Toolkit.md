@@ -99,3 +99,33 @@ conda install -c conda-forge sphinx
 ~~~
 conda install cython
 ~~~
+
+## 5. 数据科学，数据处理高阶版
+- 【scikit-optimize】
+- 【scikit-learn】
+- 【scikit-image】
+
+~~~
+conda install -c conda-forge scikit-optimize
+conda install -c conda-forge scikit-learn
+conda install -c conda-forge scikit-image
+~~~
+
+## 6. 机器学习，神经网络，图片处理，自然语言处理
+- 【keras】
+- 【pytorch】
+- 【tensorflow】
+
+~~~
+conda install -c conda-forge keras
+conda install -c conda-forge pytorch
+conda install -c conda-forge tensorflow
+~~~
+
+## 7. 线性规划，大规模线性求解器 （难度较高， 方向小众，内容较深，和实际问题密切相关）
+combinatorial optimization problems， linear programming solver
+-【or-tools】：google开源求解器
+
+~~~
+conda install -c conda-forge ortools-python
+~~~
