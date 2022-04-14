@@ -92,3 +92,10 @@ conda install -c plotly jupyter-dash
 conda install -c conda-forge python-docx
 conda install -c conda-forge sphinx
 ~~~
+
+## 4. 关于优化和加速
+- 【cyhon】：python 的超集，可以用来加速和优化代码
+
+~~~
+conda install cython
+~~~
