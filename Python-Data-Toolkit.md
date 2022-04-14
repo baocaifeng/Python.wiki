@@ -1,8 +1,9 @@
 # Conda 环境打包迁移及部署
-在联网的机器上准备好需要的python虚拟环境
-打包
+在联网的机器上准备好需要的python虚拟环境，如果是base环境，要clone出来，因为base不能被打包迁移，
+然后安装打包工具，进行打包
 ~~~
 conda install -c conda-forge conda-pack
+conda create --clone base -n <env_name>
 conda pack -n <env_name> -o output.tar.gz
 ~~~
 
