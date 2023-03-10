@@ -130,3 +130,9 @@ combinatorial optimization problems， linear programming solver
 ~~~
 conda install -c conda-forge ortools-python
 ~~~
+
+## 8. 开源图片文字识别
+Install tesseract ocr firsr
+~~~
+conda install pytesseract
+~~~
